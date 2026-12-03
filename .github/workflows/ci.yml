@@ -12,9 +12,10 @@ permissions: {}
 
 jobs:
   check:
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/check.yml@440f9dc8fd53e33db181fd1f1ef593202b7749d1 # v0.6.188
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/check.yml@404d519889f75852a85add50a621c088abc8040d # v0.6.192
     permissions:
       contents: read
     with:
+      mode: public-hosted
       hosted-runner: ubuntu-26.04
       tool-assets: .github/ci-tools.json
